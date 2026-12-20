@@ -87,8 +87,8 @@
   .btn.wa{background:#22c55e;color:#06240f}
   .btn.mail{background:#101a2e;color:#eef2f8;border:1px solid #24365a}
   footer{margin-top:34px;color:#7d8ea9;font-size:13.5px;text-align:center}
-  .sticky{position:fixed;left:14px;right:14px;bottom:14px;z-index:60;display:flex;gap:10px}
-  .sticky a{flex:1;text-align:center;padding:15px;border-radius:999px;font-weight:800;text-decoration:none;font-size:16px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  .sticky{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;z-index:60;display:flex;gap:8px;width:min(430px,calc(100% - 28px))}
+  .sticky a{flex:1;text-align:center;padding:10px 6px;border-radius:999px;font-weight:800;text-decoration:none;font-size:14px;white-space:nowrap;box-shadow:0 8px 22px rgba(0,0,0,.5)}
   .sticky .wa{background:#22c55e;color:#06240f}
   .sticky .sites{background:#d4af37;color:#14100a}
 </style>
@@ -191,7 +191,7 @@
 </main>
 
 <div class="sticky">
-  <a class="wa" href="https://wa.me/971506375442?text=Assalamualaikum%20Mobeen%2C%20I%20saw%20your%20portfolio">Chat on WhatsApp</a>
+  <a class="wa" href="https://wa.me/971506375442?text=Assalamualaikum%20Mobeen%2C%20I%20saw%20your%20portfolio">WhatsApp</a>
   <a class="sites" href="#story" onclick="window.scrollTo({top:document.getElementById('story').offsetHeight,behavior:'smooth'});return false;">My Websites</a>
 </div>
 
