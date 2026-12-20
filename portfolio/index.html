@@ -57,13 +57,13 @@
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
   @media(max-width:640px){.grid{grid-template-columns:1fr}}
   .card{background:linear-gradient(160deg,#101a2e,#0b1322);border:1px solid #24365a;border-radius:18px;padding:20px;overflow:hidden}
-  .thumb{height:120px;border-radius:12px;margin:-6px -6px 14px;display:flex;align-items:flex-end;padding:14px;font-weight:800;font-size:22px;letter-spacing:.03em;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.55)}
-  .t-cafe{background:linear-gradient(135deg,#3b2412,#8a5a22 55%,#d9a441)}
-  .t-estate{background:linear-gradient(135deg,#0e2a4a,#1d5fa8 55%,#d4af37)}
-  .t-tower{background:linear-gradient(135deg,#1a1033,#4b2a85 55%,#c9a227)}
-  .t-car{background:linear-gradient(135deg,#26060a,#8f1220 55%,#e33)}
-  .t-typing{background:linear-gradient(135deg,#06382c,#0d7a5f 55%,#37c79b)}
-  .t-jobs{background:linear-gradient(135deg,#0a2e1a,#14713f 55%,#39c26d)}
+  .thumb{height:175px;background-size:cover;background-position:center;border-radius:12px;margin:-6px -6px 14px;display:flex;align-items:flex-end;padding:14px;font-weight:800;font-size:22px;letter-spacing:.03em;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.55)}
+  .t-cafe{background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.55)),url(img/frostbean.jpg)}
+  .t-estate{background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.55)),url(img/aurelia.jpg)}
+  .t-tower{background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.55)),url(img/velmara.jpg)}
+  .t-car{background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.55)),url(img/veloce.jpg)}
+  .t-typing{background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.55)),url(img/najm.jpg)}
+  .t-jobs{background-image:linear-gradient(rgba(0,0,0,.05),rgba(0,0,0,.55)),url(img/gulfrozgar.jpg)}
   .cat{color:#d4af37;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
   .card h3{font-size:19px;margin:5px 0 6px}
   .card p{color:#b9c7dc;font-size:14.5px;margin-bottom:14px}
@@ -160,9 +160,9 @@
 
   <h2 class="reveal">Sample <span class="gold">Work</span></h2>
   <div class="grid">
-    <div class="card reveal"><div class="cat">Health · Short</div><h3>Can You Sweat Out a Fever?</h3><p>Health myth-buster Short (English) — animated explainer with timed titles, sound effects and music.</p><video controls preload="none" playsinline src="videos/health.mp4"></video></div>
-    <div class="card reveal"><div class="cat">History · Documentary Short</div><h3>Pearl Harbor — The Morning That Changed the World</h3><p>History documentary Short with captions (English) — period images matched line-by-line to narration, with zoom, music and sound design.</p><video controls preload="none" playsinline src="videos/history.mp4"></video></div>
-    <div class="card reveal"><div class="cat">Education · Trading Series</div><h3>Learn Trading — Lesson 1: What Is Trading?</h3><p>Educational series episode (English) — animated lesson with examples, timed titles and a full risk disclaimer.</p><video controls preload="none" playsinline src="videos/trading.mp4"></video></div>
+    <div class="card reveal"><div class="cat">Health · Short</div><h3>Can You Sweat Out a Fever?</h3><p>Health myth-buster Short (English) — animated explainer with timed titles, sound effects and music.</p><video controls preload="none" playsinline poster="img/poster-health.jpg" src="videos/health.mp4"></video></div>
+    <div class="card reveal"><div class="cat">History · Documentary Short</div><h3>Pearl Harbor — The Morning That Changed the World</h3><p>History documentary Short with captions (English) — period images matched line-by-line to narration, with zoom, music and sound design.</p><video controls preload="none" playsinline poster="img/poster-history.jpg" src="videos/history.mp4"></video></div>
+    <div class="card reveal"><div class="cat">Education · Trading Series</div><h3>Learn Trading — Lesson 1: What Is Trading?</h3><p>Educational series episode (English) — animated lesson with examples, timed titles and a full risk disclaimer.</p><video controls preload="none" playsinline poster="img/poster-trading.jpg" src="videos/trading.mp4"></video></div>
   </div>
 
   <h2 class="reveal">About &amp; <span class="gold">Skills</span></h2>
