@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mobeen Zahid — AI Video Editor, Content Creator &amp; Web Designer</title>
-<meta name="description" content="Portfolio of Mobeen Zahid, AI Video Editor, Content Creator and Web Designer based in Dubai, UAE. Featured documentary videos, Shorts and sample work.">
+<meta name="description" content="Portfolio of Mobeen Zahid, AI Video Editor, Content Creator and Web Designer based in Dubai, UAE. Documentary videos, Shorts and live websites with WhatsApp ordering and booking.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mobeen Zahid — AI Video Editor, Content Creator & Web Designer">
 <meta property="og:description" content="Portfolio of Mobeen Zahid, Dubai. Documentary videos, Shorts and live websites with WhatsApp ordering and booking.">
@@ -14,210 +14,238 @@
 <meta name="twitter:image" content="https://mobeen8877tt-sudo.github.io/gulfrozgar/portfolio/mobeen.jpg">
 <link rel="icon" type="image/jpeg" href="mobeen.jpg">
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { background:#0d1117; color:#e6edf3; font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; line-height:1.55; }
-  .wrap { max-width:760px; margin:0 auto; padding:24px 16px 40px; }
-  header { text-align:center; padding:28px 8px 20px; border-bottom:1px solid #21262d; }
-  h1 { font-size:30px; letter-spacing:.3px; }
-  .role { color:#58a6ff; font-size:17px; font-weight:600; margin-top:6px; }
-  .loc { color:#8b949e; margin-top:4px; }
-  .contact { margin-top:14px; font-size:15px; }
-  .contact a { color:#58a6ff; text-decoration:none; }
-  .btn { display:inline-block; margin:6px 4px 0; padding:9px 16px; border-radius:8px; background:#238636; color:#fff; text-decoration:none; font-weight:600; }
-  .btn.alt { background:#21262d; color:#e6edf3; border:1px solid #30363d; }
-  h2 { font-size:20px; margin:30px 0 10px; color:#f0f6fc; border-bottom:1px solid #21262d; padding-bottom:6px; }
-  p { color:#c9d1d9; }
-  .skills { color:#c9d1d9; }
-  .skills li { margin:4px 0 4px 18px; }
-  .card { background:#161b22; border:1px solid #30363d; border-radius:12px; padding:16px; margin:16px 0; }
-  .card h3 { font-size:17px; color:#f0f6fc; }
-  .card .cat { color:#58a6ff; font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:.6px; margin-bottom:4px; }
-  .card p { font-size:14.5px; margin:6px 0 12px; }
-  video { width:100%; max-height:70vh; border-radius:10px; background:#000; display:block; }
-  .channels li { margin:6px 0 6px 18px; color:#c9d1d9; }
-  .channels a { color:#58a6ff; text-decoration:none; word-break:break-all; }
-  .yt { position:relative; display:block; border-radius:10px; overflow:hidden; background:#000; text-decoration:none; }
-  .yt img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; }
-  .yt .play { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:64px; height:45px; border-radius:12px; background:rgba(255,0,0,.92); color:#fff; font-size:22px; line-height:45px; text-align:center; }
-  .yt .dur { position:absolute; right:8px; bottom:8px; background:rgba(0,0,0,.8); color:#fff; font-size:12.5px; padding:2px 7px; border-radius:5px; }
-  .yt .ph { aspect-ratio:16/9; display:flex; align-items:center; justify-content:center; color:#8b949e; background:linear-gradient(135deg,#161b22,#21262d); font-size:15px; padding:16px; text-align:center; }
-  .shorts { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:16px 0; }
-  @media (max-width:560px){ .shorts { grid-template-columns:repeat(2,1fr); } }
-  .short .yt img { aspect-ratio:9/16; }
-  .short h3 { font-size:14.5px; color:#f0f6fc; margin-top:8px; }
-  .short p { font-size:13px; margin:3px 0 0; }
-  footer { margin-top:34px; padding-top:16px; border-top:1px solid #21262d; color:#8b949e; font-size:13.5px; text-align:center; }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{background:#070b14;color:#eef2f8;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden;touch-action:pan-y}
+  a{color:inherit}
+  /* ---------- scroll story ---------- */
+  #story{height:340svh;position:relative}
+  #stage{position:fixed;inset:0;display:none;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,#16233f 0%,#0a1120 55%,#070b14 100%)}
+  #stage.on{display:flex}
+  .glow{position:absolute;width:70vmin;height:70vmin;border-radius:50%;background:radial-gradient(circle,rgba(212,175,55,.28),rgba(212,175,55,0) 65%);top:8%;left:50%;transform:translateX(-50%)}
+  .skyline{position:absolute;left:0;right:0;bottom:0;height:26svh;opacity:.5}
+  .hero{position:relative;text-align:center;padding:0 20px;max-width:720px}
+  .ringwrap{position:relative;width:168px;height:168px;margin:0 auto 18px}
+  .ring{position:absolute;inset:0;border-radius:50%;border:3px solid rgba(212,175,55,.25);border-top-color:#d4af37;transform:rotate(0deg)}
+  .ring2{position:absolute;inset:-14px;border-radius:50%;border:1px dashed rgba(120,170,255,.35)}
+  .hero img.face{position:absolute;inset:10px;width:148px;height:148px;border-radius:50%;object-fit:cover}
+  .kicker{letter-spacing:.35em;font-size:12px;color:#d4af37;font-weight:700;text-transform:uppercase}
+  h1.name{font-size:clamp(38px,10vw,64px);letter-spacing:.04em;line-height:1.05;margin:8px 0 4px;font-weight:800}
+  h1.name span{display:inline-block;opacity:0;transform:translateY(26px)}
+  .roles{height:34px;font-size:clamp(18px,5vw,26px);font-weight:700;color:#7db4ff;position:relative}
+  .roles div{position:absolute;left:0;right:0;opacity:0;transform:translateY(14px)}
+  .loc{color:#9fb0c7;margin-top:6px;font-size:15px}
+  .stats{display:flex;gap:14px;justify-content:center;margin-top:26px;flex-wrap:wrap}
+  .stat{background:rgba(255,255,255,.05);border:1px solid rgba(212,175,55,.35);border-radius:14px;padding:10px 16px;min-width:96px;opacity:0;transform:translateY(18px)}
+  .stat b{display:block;font-size:24px;color:#d4af37}
+  .stat small{color:#9fb0c7;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+  .scrollhint{position:absolute;bottom:26px;left:0;right:0;text-align:center;color:#9fb0c7;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+  .scrollhint i{display:block;width:22px;height:36px;border:2px solid #9fb0c7;border-radius:12px;margin:8px auto 0;position:relative}
+  .scrollhint i:after{content:"";position:absolute;left:50%;top:6px;width:4px;height:8px;margin-left:-2px;border-radius:3px;background:#d4af37;animation:drop 1.6s infinite}
+  @keyframes drop{0%{transform:translateY(0);opacity:1}70%{transform:translateY(12px);opacity:0}100%{opacity:0}}
+  #bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#d4af37,#7db4ff);width:0;z-index:50}
+  /* ---------- content ---------- */
+  main{position:relative;background:#070b14;z-index:2}
+  .wrap{max-width:860px;margin:0 auto;padding:10px 18px 110px}
+  h2{font-size:clamp(24px,6vw,34px);margin:52px 0 6px;font-weight:800}
+  h2 .gold{color:#d4af37}
+  .sub{color:#9fb0c7;margin-bottom:18px}
+  .reveal{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}
+  .chip{background:#101a2e;border:1px solid #24365a;color:#cfe0f7;padding:8px 14px;border-radius:999px;font-size:14px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}}
+  .card{background:linear-gradient(160deg,#101a2e,#0b1322);border:1px solid #24365a;border-radius:18px;padding:20px;overflow:hidden}
+  .thumb{height:120px;border-radius:12px;margin:-6px -6px 14px;display:flex;align-items:flex-end;padding:14px;font-weight:800;font-size:22px;letter-spacing:.03em;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.55)}
+  .t-cafe{background:linear-gradient(135deg,#3b2412,#8a5a22 55%,#d9a441)}
+  .t-estate{background:linear-gradient(135deg,#0e2a4a,#1d5fa8 55%,#d4af37)}
+  .t-tower{background:linear-gradient(135deg,#1a1033,#4b2a85 55%,#c9a227)}
+  .t-car{background:linear-gradient(135deg,#26060a,#8f1220 55%,#e33)}
+  .t-typing{background:linear-gradient(135deg,#06382c,#0d7a5f 55%,#37c79b)}
+  .t-jobs{background:linear-gradient(135deg,#0a2e1a,#14713f 55%,#39c26d)}
+  .cat{color:#d4af37;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+  .card h3{font-size:19px;margin:5px 0 6px}
+  .card p{color:#b9c7dc;font-size:14.5px;margin-bottom:14px}
+  .btn{display:inline-block;padding:11px 20px;border-radius:999px;background:linear-gradient(90deg,#d4af37,#b8912a);color:#14100a;font-weight:800;text-decoration:none;font-size:15px}
+  .btn:active{transform:scale(.97)}
+  .yt{position:relative;display:block;border-radius:12px;overflow:hidden;background:#000;text-decoration:none}
+  .yt img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+  .yt .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:45px;border-radius:12px;background:rgba(255,0,0,.92);color:#fff;font-size:22px;line-height:45px;text-align:center}
+  .yt .dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.8);color:#fff;font-size:12.5px;padding:2px 7px;border-radius:5px}
+  .shorts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  @media(max-width:560px){.shorts{grid-template-columns:repeat(2,1fr)}}
+  .short .yt img{aspect-ratio:9/16}
+  .short h3{font-size:14.5px;margin-top:8px}
+  .short p{font-size:13px;color:#9fb0c7;margin-top:3px}
+  video{width:100%;max-height:70vh;border-radius:12px;background:#000;display:block}
+  .channels li{margin:8px 0 8px 18px;color:#c9d6ea}
+  .channels a{color:#7db4ff;text-decoration:none}
+  .cta{text-align:center;background:linear-gradient(160deg,#14264a,#0b1322);border:1px solid rgba(212,175,55,.45);border-radius:20px;padding:30px 20px;margin-top:54px}
+  .cta h2{margin-top:0}
+  .cta .btn{margin:8px 5px 0}
+  .btn.wa{background:#22c55e;color:#06240f}
+  .btn.mail{background:#101a2e;color:#eef2f8;border:1px solid #24365a}
+  footer{margin-top:34px;color:#7d8ea9;font-size:13.5px;text-align:center}
+  .sticky{position:fixed;left:14px;right:14px;bottom:14px;z-index:60;display:flex;gap:10px}
+  .sticky a{flex:1;text-align:center;padding:15px;border-radius:999px;font-weight:800;text-decoration:none;font-size:16px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  .sticky .wa{background:#22c55e;color:#06240f}
+  .sticky .sites{background:#d4af37;color:#14100a}
 </style>
 </head>
 <body>
+<div id="bar"></div>
+
+<section id="story">
+  <div id="stage">
+    <div class="glow"></div>
+    <svg class="skyline" viewBox="0 0 1200 260" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#0e1830" d="M0 260V170h60v-40h40v40h50V90h35V60h20v30h30v80h55V120h45v-25h30v25h40v50h60V70l18-45 18 45v100h55v-60h40v60h50V100h35V75h22v25h28v70h58v-45h42v45h48V95h34v-20h20v20h30v75h55v-55h40v55h52V85h36v85h60v90z"/>
+    </svg>
+    <div class="hero">
+      <div class="ringwrap" id="ringwrap">
+        <div class="ring2" id="ring2"></div>
+        <div class="ring" id="ring"></div>
+        <img class="face" src="mobeen.jpg" alt="Mobeen Zahid">
+      </div>
+      <div class="kicker" id="kicker">Dubai · UAE</div>
+      <h1 class="name" id="name">MOBEEN ZAHID</h1>
+      <div class="roles" id="roles">
+        <div>AI Video Editor</div>
+        <div>Content Creator</div>
+        <div>Web Designer</div>
+      </div>
+      <div class="loc" id="loc">Videos that stop the scroll. Websites that take orders.</div>
+      <div class="stats">
+        <div class="stat" id="st1"><b>6</b><small>Live Websites</small></div>
+        <div class="stat" id="st2"><b>670+</b><small>Live Jobs Listed</small></div>
+        <div class="stat" id="st3"><b>3</b><small>Languages</small></div>
+      </div>
+    </div>
+    <div class="scrollhint" id="hint">Scroll<i></i></div>
+  </div>
+</section>
+
+<main>
 <div class="wrap">
 
-  <header>
-    <img src="mobeen.jpg" alt="Mobeen Zahid" style="width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid #58a6ff;margin-bottom:12px;">
-    <h1>Mobeen Zahid</h1>
-    <div class="role">AI Video Editor &amp; Content Creator · Web Designer</div>
-    <div class="loc">Dubai, UAE</div>
-    <div class="contact">
-      <a class="btn" href="https://wa.me/971506375442">WhatsApp: +971 50 637 5442</a>
-      <a class="btn alt" href="mailto:abdulmobeen517@gmail.com">abdulmobeen517@gmail.com</a>
-    </div>
-  </header>
-
-  <h2>About</h2>
-  <p>Creates videos end-to-end — research, script, AI-assisted production, voiceover, captions, thumbnails, sound design and daily posting — from 5-minute documentaries to viral-format Shorts. Also designs simple, fast websites for small businesses. Runs his own YouTube, Instagram and TikTok channels. Strengths: AI video/image tools, scripting, English/Hindi/Urdu voiceover, hooks and retention editing.</p>
-
-  <h2>Skills</h2>
-  <ul class="skills">
-    <li>AI video generation &amp; editing tools</li>
-    <li>Scriptwriting (English/Hindi/Urdu)</li>
-    <li>Voiceover</li>
-    <li>Captions &amp; subtitles</li>
-    <li>Sound effects &amp; music timing</li>
-    <li>YouTube Shorts / Reels / TikTok</li>
-    <li>Social media posting &amp; channel management</li>
-    <li>Thumbnail design</li>
-    <li>Web design for small businesses (services, prices, WhatsApp button)</li>
-  </ul>
-
-  <h2>Featured Videos</h2>
-  <p>Documentaries and Shorts published on YouTube — tap any thumbnail to watch.</p>
-
-  <div class="card">
-    <div class="cat">Documentary · Hindi</div>
-    <h3>Kakori Train Action 1925</h3>
-    <p>Long documentary (4:53) produced end-to-end: research, script, Hindi narration, AI scenes, captions and a custom thumbnail.</p>
-    <a class="yt" href="https://youtu.be/1z1yNPqeCjg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/1z1yNPqeCjg/hqdefault.jpg" alt="Kakori Train Action 1925 thumbnail" loading="lazy"><span class="play">▶</span><span class="dur">4:53</span></a>
+  <h2 class="reveal">My <span class="gold">Websites</span></h2>
+  <p class="sub reveal">Designed and built by Mobeen — scroll-animated pages, real menus and prices, WhatsApp ordering and booking built in. Tap any one to open it live.</p>
+  <div class="grid">
+    <div class="card reveal"><div class="thumb t-cafe">FROSTBEAN</div><div class="cat">Cafe · Scroll Animation · WhatsApp Ordering</div><h3>Shaken Iced Coffee Cafe</h3><p>Scroll and the shaker fills, shakes, frosts over and pours your coffee. Full cafe website with menu, AED prices, locations and WhatsApp ordering.</p><a class="btn" href="https://mobeen8877tt-sudo.github.io/gulfrozgar/sites/frostbean/" target="_blank" rel="noopener">Open Website</a></div>
+    <div class="card reveal"><div class="thumb t-estate">AURELIA</div><div class="cat">Real Estate · Listings · Viewing Booking</div><h3>AURELIA Estates — Dubai</h3><p>Scroll and a tower builds itself floor by floor over real Dubai photos. Listings with Buy/Rent filters, mortgage calculator and WhatsApp viewing booking.</p><a class="btn" href="https://mobeen8877tt-sudo.github.io/gulfrozgar/sites/aurelia-estates/" target="_blank" rel="noopener">Open Website</a></div>
+    <div class="card reveal"><div class="thumb t-tower">VELMARA</div><div class="cat">Off-Plan Project · Payment Calculator</div><h3>VELMARA Twin Towers</h3><p>Twisting twin towers rise from the podium as you scroll, gold ribbon wrapping up to the sphere and spire. Residences, prices and a working payment-plan calculator.</p><a class="btn" href="https://mobeen8877tt-sudo.github.io/gulfrozgar/sites/velmara-towers/" target="_blank" rel="noopener">Open Website</a></div>
+    <div class="card reveal"><div class="thumb t-car">VELOCE</div><div class="cat">Car Rental · Fleet · WhatsApp Booking</div><h3>VELOCE Rent a Car — Dubai</h3><p>A muscle car builds itself piece by piece as you scroll. Full fleet with daily AED prices, filters and a booking form that sends the total on WhatsApp.</p><a class="btn" href="https://mobeen8877tt-sudo.github.io/gulfrozgar/sites/veloce-rent-a-car/" target="_blank" rel="noopener">Open Website</a></div>
+    <div class="card reveal"><div class="thumb t-typing">NAJM AL NOOR</div><div class="cat">Typing Centre · Client Demo · Deira</div><h3>Najm Al Noor Typing</h3><p>Client demo website: photo-led services (visa typing, Emirates ID, medical, labour contract), reviews, location near Union Metro and WhatsApp enquiry.</p><a class="btn" href="https://mobeen8877tt-sudo.github.io/gulfrozgar/sites/najm-al-noor-typing/" target="_blank" rel="noopener">Open Website</a></div>
+    <div class="card reveal"><div class="thumb t-jobs">GULFROZGAR</div><div class="cat">Jobs Website · Live · Updated Daily</div><h3>Gulf Jobs for Pakistani Workers</h3><p>Live jobs website designed and managed by Mobeen, updated daily with verified Gulf job postings — 670+ live jobs, 100% free for job seekers.</p><a class="btn" href="https://mobeen8877tt-sudo.github.io/gulfrozgar/" target="_blank" rel="noopener">Open Website</a></div>
   </div>
 
-  <div class="card">
-    <div class="cat">Documentary · Mystery</div>
-    <h3>Purulia Arms Drop 1995</h3>
-    <p>Mystery documentary (4:00) with a strong curiosity hook and bold, high-click thumbnail design.</p>
-    <a class="yt" href="https://youtu.be/yAJ4XSqy6gI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/yAJ4XSqy6gI/hqdefault.jpg" alt="Purulia Arms Drop 1995 thumbnail" loading="lazy"><span class="play">▶</span><span class="dur">4:00</span></a>
+  <h2 class="reveal">Featured <span class="gold">Videos</span></h2>
+  <p class="sub reveal">Documentaries published on YouTube — tap any thumbnail to watch.</p>
+  <div class="grid">
+    <div class="card reveal"><div class="cat">Documentary · Hindi</div><h3>Kakori Train Action 1925</h3><p>Long documentary (4:53) produced end-to-end: research, script, Hindi narration, AI scenes, captions and a custom thumbnail.</p><a class="yt" href="https://youtu.be/1z1yNPqeCjg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/1z1yNPqeCjg/hqdefault.jpg" alt="Kakori Train Action 1925 thumbnail" loading="lazy"><span class="play">▶</span><span class="dur">4:53</span></a></div>
+    <div class="card reveal"><div class="cat">Documentary · Mystery</div><h3>Purulia Arms Drop 1995</h3><p>Mystery documentary (4:00) with a strong curiosity hook and bold, high-click thumbnail design.</p><a class="yt" href="https://youtu.be/yAJ4XSqy6gI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/yAJ4XSqy6gI/hqdefault.jpg" alt="Purulia Arms Drop 1995 thumbnail" loading="lazy"><span class="play">▶</span><span class="dur">4:00</span></a></div>
+    <div class="card reveal"><div class="cat">Documentary · Hindi</div><h3>Chhote Sahibzade — Veer Bal Diwas</h3><p>Long documentary (4:31) on a sensitive historical topic, handled with respect.</p><a class="yt" href="https://youtu.be/mf6xUp92RtM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/mf6xUp92RtM/hqdefault.jpg" alt="Chhote Sahibzade documentary thumbnail" loading="lazy"><span class="play">▶</span><span class="dur">4:31</span></a></div>
   </div>
 
-  <div class="card">
-    <div class="cat">Documentary · Hindi</div>
-    <h3>Chhote Sahibzade — Veer Bal Diwas</h3>
-    <p>Long documentary (4:31) on a sensitive historical topic, handled with respect. Publishing 23 December.</p>
-    <a class="yt" href="https://youtu.be/mf6xUp92RtM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/mf6xUp92RtM/hqdefault.jpg" alt="Chhote Sahibzade documentary thumbnail" loading="lazy" onerror="this.outerHTML='&lt;div class=&quot;ph&quot;&gt;Chhote Sahibzade — publishing 23 December&lt;/div&gt;'"><span class="play">▶</span><span class="dur">4:31</span></a>
-  </div>
-
-  <h2>Featured Shorts</h2>
-
+  <h2 class="reveal">Featured <span class="gold">Shorts</span></h2>
   <div class="shorts">
-    <div class="short">
-      <a class="yt" href="https://youtube.com/shorts/VsR-EOskADQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/VsR-EOskADQ/hqdefault.jpg" alt="Pearl Harbor Short thumbnail" loading="lazy"><span class="play">▶</span></a>
-      <h3>Pearl Harbor Short</h3>
-      <p>Channel's most-watched video — 733 views. Proof the hook works.</p>
-    </div>
-    <div class="short">
-      <a class="yt" href="https://youtube.com/shorts/LApaFqpZQa4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/LApaFqpZQa4/hqdefault.jpg" alt="Chai Ka Itihaas Short thumbnail" loading="lazy"><span class="play">▶</span><span class="dur">0:52</span></a>
-      <h3>Chai Ka Itihaas</h3>
-      <p>52s Short with Roman Urdu subtitles — daily series format.</p>
-    </div>
-    <div class="short">
-      <a class="yt" href="https://youtube.com/shorts/BjyF8_kh3Hk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/BjyF8_kh3Hk/hqdefault.jpg" alt="History of Christmas Short thumbnail" loading="lazy"><span class="play">▶</span><span class="dur">0:55</span></a>
-      <h3>History of Christmas</h3>
-      <p>55s Short made on a trending seasonal topic, on time.</p>
-    </div>
-    <div class="short">
-      <a class="yt" href="https://youtube.com/shorts/MX9lssZjfnI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/MX9lssZjfnI/hqdefault.jpg" alt="Purulia Short 1 thumbnail" loading="lazy"><span class="play">▶</span></a>
-      <h3>Purulia Short 1</h3>
-      <p>Repurposed from the long documentary.</p>
-    </div>
-    <div class="short">
-      <a class="yt" href="https://youtube.com/shorts/TXlV98Q2Cak" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/TXlV98Q2Cak/hqdefault.jpg" alt="Purulia Short 2 thumbnail" loading="lazy"><span class="play">▶</span></a>
-      <h3>Purulia Short 2</h3>
-      <p>One long video, three Shorts — content repurposing.</p>
-    </div>
-    <div class="short">
-      <a class="yt" href="https://youtube.com/shorts/u9iYV8ObSdM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/u9iYV8ObSdM/hqdefault.jpg" alt="Purulia Short 3 thumbnail" loading="lazy"><span class="play">▶</span></a>
-      <h3>Purulia Short 3</h3>
-      <p>Repurposed from the long documentary.</p>
-    </div>
+    <div class="short reveal"><a class="yt" href="https://youtube.com/shorts/VsR-EOskADQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/VsR-EOskADQ/hqdefault.jpg" alt="Pearl Harbor Short thumbnail" loading="lazy"><span class="play">▶</span></a><h3>Pearl Harbor Short</h3><p>Channel's most-watched video — 733 views. Proof the hook works.</p></div>
+    <div class="short reveal"><a class="yt" href="https://youtube.com/shorts/LApaFqpZQa4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/LApaFqpZQa4/hqdefault.jpg" alt="Chai Ka Itihaas Short thumbnail" loading="lazy"><span class="play">▶</span><span class="dur">0:52</span></a><h3>Chai Ka Itihaas</h3><p>52s Short with Roman Urdu subtitles — daily series format.</p></div>
+    <div class="short reveal"><a class="yt" href="https://youtube.com/shorts/BjyF8_kh3Hk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/BjyF8_kh3Hk/hqdefault.jpg" alt="History of Christmas Short thumbnail" loading="lazy"><span class="play">▶</span><span class="dur">0:55</span></a><h3>History of Christmas</h3><p>55s Short made on a trending seasonal topic, on time.</p></div>
+    <div class="short reveal"><a class="yt" href="https://youtube.com/shorts/MX9lssZjfnI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/MX9lssZjfnI/hqdefault.jpg" alt="Purulia Short 1 thumbnail" loading="lazy"><span class="play">▶</span></a><h3>Purulia Short 1</h3><p>Repurposed from the long documentary.</p></div>
+    <div class="short reveal"><a class="yt" href="https://youtube.com/shorts/TXlV98Q2Cak" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/TXlV98Q2Cak/hqdefault.jpg" alt="Purulia Short 2 thumbnail" loading="lazy"><span class="play">▶</span></a><h3>Purulia Short 2</h3><p>One long video, three Shorts — content repurposing.</p></div>
+    <div class="short reveal"><a class="yt" href="https://youtube.com/shorts/u9iYV8ObSdM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/u9iYV8ObSdM/hqdefault.jpg" alt="Purulia Short 3 thumbnail" loading="lazy"><span class="play">▶</span></a><h3>Purulia Short 3</h3><p>Repurposed from the long documentary.</p></div>
   </div>
 
-  <h2>Sample Work</h2>
-
-  <div class="card">
-    <div class="cat">Health · Short</div>
-    <h3>Can You Sweat Out a Fever?</h3>
-    <p>Health myth-buster Short (English) — animated explainer with timed titles, sound effects and music.</p>
-    <video controls preload="none" playsinline src="videos/health.mp4"></video>
+  <h2 class="reveal">Sample <span class="gold">Work</span></h2>
+  <div class="grid">
+    <div class="card reveal"><div class="cat">Health · Short</div><h3>Can You Sweat Out a Fever?</h3><p>Health myth-buster Short (English) — animated explainer with timed titles, sound effects and music.</p><video controls preload="none" playsinline src="videos/health.mp4"></video></div>
+    <div class="card reveal"><div class="cat">History · Documentary Short</div><h3>Pearl Harbor — The Morning That Changed the World</h3><p>History documentary Short with captions (English) — period images matched line-by-line to narration, with zoom, music and sound design.</p><video controls preload="none" playsinline src="videos/history.mp4"></video></div>
+    <div class="card reveal"><div class="cat">Education · Trading Series</div><h3>Learn Trading — Lesson 1: What Is Trading?</h3><p>Educational series episode (English) — animated lesson with examples, timed titles and a full risk disclaimer.</p><video controls preload="none" playsinline src="videos/trading.mp4"></video></div>
   </div>
 
-  <div class="card">
-    <div class="cat">History · Documentary Short</div>
-    <h3>Pearl Harbor — The Morning That Changed the World</h3>
-    <p>History documentary Short with captions (English) — period images matched line-by-line to narration, with zoom, music and sound design.</p>
-    <video controls preload="none" playsinline src="videos/history.mp4"></video>
+  <h2 class="reveal">About &amp; <span class="gold">Skills</span></h2>
+  <p class="sub reveal">Creates videos end-to-end — research, script, AI-assisted production, voiceover, captions, thumbnails, sound design and daily posting — from 5-minute documentaries to viral-format Shorts. Also designs fast, animated websites for small businesses with WhatsApp ordering and booking. Runs his own YouTube, Instagram and TikTok channels.</p>
+  <div class="chips reveal">
+    <span class="chip">AI video generation &amp; editing</span><span class="chip">Scriptwriting — English / Hindi / Urdu</span><span class="chip">Voiceover</span><span class="chip">Captions &amp; subtitles</span><span class="chip">Sound effects &amp; music timing</span><span class="chip">Shorts / Reels / TikTok</span><span class="chip">Thumbnail design</span><span class="chip">Channel management</span><span class="chip">Animated web design</span><span class="chip">WhatsApp ordering &amp; booking</span>
   </div>
 
-  <div class="card">
-    <div class="cat">Education · Trading Series</div>
-    <h3>Learn Trading — Lesson 1: What Is Trading?</h3>
-    <p>Educational series episode (English) — animated lesson with examples, timed titles and a full risk disclaimer.</p>
-    <video controls preload="none" playsinline src="videos/trading.mp4"></video>
-  </div>
-
-  <h2>My Websites</h2>
-  <p>Websites designed and built by Mobeen — tap any one to open it live. Scroll-animated product pages, real menus and prices, and WhatsApp ordering/booking built in.</p>
-
-  <div class="card">
-    <div class="cat">Cafe · Scroll Animation · WhatsApp Ordering</div>
-    <h3>FROSTBEAN — Shaken Iced Coffee Cafe</h3>
-    <p>Scroll and the shaker fills, shakes, frosts over and pours your coffee. Full cafe website with menu, AED prices, locations and WhatsApp ordering.</p>
-    <a class="btn" href="https://mobeen8877tt-sudo.github.io/gulfrozgar/sites/frostbean/" target="_blank" rel="noopener">Open Website</a>
-  </div>
-
-  <div class="card">
-    <div class="cat">Real Estate · Listings · Viewing Booking</div>
-    <h3>AURELIA Estates — Dubai Real Estate</h3>
-    <p>Scroll and a tower builds itself floor by floor over real Dubai photos. Property listings with Buy/Rent filters, mortgage calculator and WhatsApp viewing booking.</p>
-    <a class="btn" href="https://mobeen8877tt-sudo.github.io/gulfrozgar/sites/aurelia-estates/" target="_blank" rel="noopener">Open Website</a>
-  </div>
-
-  <div class="card">
-    <div class="cat">Off-Plan Project · Payment Plan Calculator</div>
-    <h3>VELMARA Twin Towers — Luxury Project Launch</h3>
-    <p>Twisting twin towers rise from the podium as you scroll, gold ribbon wrapping up to the sphere and spire. Residences, prices and a working payment-plan calculator.</p>
-    <a class="btn" href="https://mobeen8877tt-sudo.github.io/gulfrozgar/sites/velmara-towers/" target="_blank" rel="noopener">Open Website</a>
-  </div>
-
-  <div class="card">
-    <div class="cat">Car Rental · Fleet · WhatsApp Booking</div>
-    <h3>VELOCE Rent a Car — Dubai</h3>
-    <p>A muscle car builds itself piece by piece as you scroll. Full fleet with daily AED prices, filters and a booking form that calculates the total and sends it on WhatsApp.</p>
-    <a class="btn" href="https://mobeen8877tt-sudo.github.io/gulfrozgar/sites/veloce-rent-a-car/" target="_blank" rel="noopener">Open Website</a>
-  </div>
-
-  <div class="card">
-    <div class="cat">Typing Centre · Client Demo · Deira</div>
-    <h3>Najm Al Noor Typing — Documents Clearing, Deira</h3>
-    <p>Client demo website: photo-led services (visa typing, Emirates ID, medical, labour contract), reviews, location near Union Metro and WhatsApp enquiry.</p>
-    <a class="btn" href="https://mobeen8877tt-sudo.github.io/gulfrozgar/sites/najm-al-noor-typing/" target="_blank" rel="noopener">Open Website</a>
-  </div>
-
-  <div class="card">
-    <div class="cat">Jobs Website · Live · Updated Daily</div>
-    <h3>GulfRozgar — Gulf Jobs for Pakistani Workers</h3>
-    <p>Live jobs website designed and managed by Mobeen, updated daily with verified Gulf job postings — 670+ live jobs, 100% free for job seekers.</p>
-    <a class="btn" href="https://mobeen8877tt-sudo.github.io/gulfrozgar/" target="_blank" rel="noopener">Open Website</a>
-  </div>
-
-  <h2>Channels</h2>
-  <ul class="channels">
+  <h2 class="reveal">Channels</h2>
+  <ul class="channels reveal">
     <li>Instagram: @mobeen.1200</li>
     <li>TikTok: @mobeen822 (4.6k followers)</li>
     <li>YouTube: @wealthpages-f1r</li>
-    <li>GulfRozgar — Gulf jobs site designed &amp; managed by Mobeen (660+ live jobs): <a href="https://mobeen8877tt-sudo.github.io/gulfrozgar/">mobeen8877tt-sudo.github.io/gulfrozgar</a></li>
+    <li>GulfRozgar — Gulf jobs site designed &amp; managed by Mobeen (670+ live jobs): <a href="https://mobeen8877tt-sudo.github.io/gulfrozgar/">mobeen8877tt-sudo.github.io/gulfrozgar</a></li>
   </ul>
 
-  <footer>
-    Currently on a Transguard employment visa — a new employer would handle the visa transfer.
-  </footer>
+  <div class="cta reveal">
+    <h2>Let's build <span class="gold">yours</span></h2>
+    <p class="sub">A video series, a channel, or a website that takes orders on WhatsApp — message me and I will make a free sample first.</p>
+    <a class="btn wa" href="https://wa.me/971506375442?text=Assalamualaikum%20Mobeen%2C%20I%20saw%20your%20portfolio">WhatsApp: +971 50 637 5442</a>
+    <a class="btn mail" href="mailto:abdulmobeen517@gmail.com">abdulmobeen517@gmail.com</a>
+  </div>
 
+  <footer>Currently on a Transguard employment visa — a new employer would handle the visa transfer.<br>© Mobeen Zahid · Dubai, UAE</footer>
 </div>
+</main>
+
+<div class="sticky">
+  <a class="wa" href="https://wa.me/971506375442?text=Assalamualaikum%20Mobeen%2C%20I%20saw%20your%20portfolio">Chat on WhatsApp</a>
+  <a class="sites" href="#story" onclick="window.scrollTo({top:document.getElementById('story').offsetHeight,behavior:'smooth'});return false;">My Websites</a>
+</div>
+
+<script>
+(function(){
+  var name=document.getElementById('name');
+  name.innerHTML=name.textContent.split('').map(function(c){return '<span>'+(c===' '?'&nbsp;':c)+'</span>'}).join('');
+  var letters=name.querySelectorAll('span');
+  var roles=document.querySelectorAll('#roles div');
+  var stage=document.getElementById('stage'),story=document.getElementById('story');
+  var ring=document.getElementById('ring'),ring2=document.getElementById('ring2'),ringwrap=document.getElementById('ringwrap');
+  var kicker=document.getElementById('kicker'),loc=document.getElementById('loc'),hint=document.getElementById('hint');
+  var stats=[document.getElementById('st1'),document.getElementById('st2'),document.getElementById('st3')];
+  var bar=document.getElementById('bar');
+  function clamp(v){return Math.max(0,Math.min(1,v))}
+  function seg(p,a,b){return clamp((p-a)/(b-a))}
+  function frame(){
+    var r=story.getBoundingClientRect();
+    var total=story.offsetHeight-window.innerHeight;
+    var p=clamp(-r.top/Math.max(1,total));
+    var inView=r.bottom>0&&r.top<window.innerHeight;
+    stage.classList.toggle('on',inView);
+    if(inView){
+      var grow=0.55+0.45*seg(p,0,0.35);
+      ringwrap.style.transform='scale('+grow+')';
+      ringwrap.style.opacity=seg(p,0,0.12);
+      ring.style.transform='rotate('+(p*540)+'deg)';
+      ring2.style.transform='rotate('+(-p*360)+'deg)';
+      kicker.style.opacity=seg(p,0.08,0.2);
+      letters.forEach(function(el,i){
+        var t=seg(p,0.12+i*0.016,0.3+i*0.016);
+        el.style.opacity=t;el.style.transform='translateY('+((1-t)*26)+'px)';
+      });
+      roles.forEach(function(el,i){
+        var a=0.38+i*0.17,b=a+0.17;
+        var t=(i===2)?seg(p,a,b):seg(p,a,a+0.06)*(1-seg(p,b-0.05,b));
+        el.style.opacity=t;el.style.transform='translateY('+((1-seg(p,a,a+0.06))*14)+'px)';
+      });
+      loc.style.opacity=seg(p,0.55,0.68);
+      stats.forEach(function(el,i){
+        var t=seg(p,0.68+i*0.08,0.82+i*0.08);
+        el.style.opacity=t;el.style.transform='translateY('+((1-t)*18)+'px)';
+      });
+      hint.style.opacity=1-seg(p,0.02,0.12);
+    }
+    var doc=document.documentElement;
+    var max=doc.scrollHeight-window.innerHeight;
+    bar.style.width=(max>0?(window.scrollY/max*100):0)+'%';
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
 </body>
 </html>
