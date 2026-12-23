@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sands Fitness — Gym in Motor City, Dubai</title>
+<meta name="description" content="Sands Fitness (CMS Fitness Club LLC) — gym in Motor City, Dubai. Weights, cardio, group classes and personal training. Call +971 4 420 7997 or WhatsApp +971 52 153 7623.">
+<meta property="og:title" content="Sands Fitness — Motor City, Dubai">
+<meta property="og:description" content="Weights, cardio, group classes and personal training in Motor City, Dubai.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=80&auto=format&fit=crop">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#14181d;--mut:#5b6470;--acc:#e8590c;--acc2:#1faa59;--bg:#fff;--soft:#f4f6f8;--line:#e5e9ee}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;padding-bottom:64px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:10px 16px}
+.logo{font-weight:900;font-size:20px;letter-spacing:.5px}
+.logo span{color:var(--acc)}
+.top a.call{background:var(--ink);color:#fff;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px}
+.hero{position:relative;min-height:72svh;display:flex;align-items:flex-end;color:#fff}
+.hero .ph{position:absolute;inset:0}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,18,.15) 30%,rgba(10,14,18,.82) 88%)}
+.hero .in{position:relative;padding:28px 18px 34px;max-width:760px}
+.badge{display:inline-block;background:var(--acc);color:#fff;font-weight:800;font-size:12px;letter-spacing:1px;padding:5px 10px;border-radius:6px;text-transform:uppercase}
+.hero h1{font-size:clamp(34px,9vw,58px);line-height:1.05;font-weight:900;margin:12px 0 8px}
+.hero p{font-size:17px;color:#e8edf2;max-width:540px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:16px;padding:14px 20px;border-radius:12px}
+.btn.wa{background:var(--acc2);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+section{padding:38px 18px;max-width:1080px;margin:0 auto}
+h2{font-size:clamp(24px,6vw,34px);font-weight:900;line-height:1.15}
+.sub{color:var(--mut);margin:8px 0 22px;max-width:640px}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.grid.c3{grid-template-columns:1fr 1fr 1fr}}
+.card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.card .ph{height:190px}
+.card .tx{padding:16px}
+.card h3{font-size:18px;font-weight:800;margin-bottom:4px}
+.card p{color:var(--mut);font-size:15px}
+.soft{background:var(--soft)}
+.plans{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:760px){.plans{grid-template-columns:1fr 1fr 1fr}}
+.plan{border:2px solid var(--line);border-radius:16px;padding:22px;background:#fff}
+.plan.hot{border-color:var(--acc)}
+.plan .tag{font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--acc)}
+.plan h3{font-size:22px;font-weight:900;margin:6px 0}
+.plan ul{list-style:none;color:var(--mut);font-size:15px;margin:10px 0 18px}
+.plan li{padding:5px 0 5px 24px;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--acc2);font-weight:900}
+.plan .btn{width:100%;justify-content:center;background:var(--ink);color:#fff;font-size:15px;padding:13px}
+.plan.hot .btn{background:var(--acc)}
+.split{display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
+@media(min-width:820px){.split{grid-template-columns:1.1fr 1fr}}
+.split .ph{height:320px;border-radius:16px;overflow:hidden}
+.info{display:grid;grid-template-columns:1fr;gap:12px;margin-top:6px}
+@media(min-width:640px){.info{grid-template-columns:1fr 1fr}}
+.info .box{border:1px solid var(--line);border-radius:14px;padding:16px}
+.info .k{font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--mut)}
+.info .v{font-weight:700;margin-top:4px}
+footer{background:var(--ink);color:#cfd6de;padding:34px 18px;text-align:center}
+footer .logo{color:#fff}
+footer p{font-size:14px;margin-top:8px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;background:#fff;border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:10px}
+.bar a{flex:1;text-align:center;font-weight:800;font-size:15px;padding:12px;border-radius:10px}
+.bar .c{background:var(--ink);color:#fff}
+.bar .w{background:var(--acc2);color:#fff}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="logo">SANDS <span>FITNESS</span></div>
+  <a class="call" href="tel:+97144207997">Call Now</a>
+</header>
+<div class="hero">
+  <div class="ph"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1400&q=80&auto=format&fit=crop" alt="Sands Fitness gym floor with weights and machines"></div>
+  <div class="in">
+    <span class="badge">Motor City, Dubai</span>
+    <h1>Train Strong.<br>Feel Your Best.</h1>
+    <p>Weights, cardio, group classes and personal training — right here in Motor City. Walk in, look around, and start today.</p>
+    <div class="cta">
+      <a class="btn wa" href="https://wa.me/971521537623?text=Hello%20Sands%20Fitness%2C%20I%20would%20like%20to%20ask%20about%20membership." target="_blank" rel="noopener">WhatsApp Us</a>
+      <a class="btn ghost" href="#plans">Membership Plans</a>
+    </div>
+  </div>
+</div>
+<section>
+  <h2>Everything you need to train</h2>
+  <p class="sub">One gym for strength, cardio, classes and coaching — for beginners and regulars alike.</p>
+  <div class="grid c3">
+    <div class="card"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=900&q=80&auto=format&fit=crop" alt="Free weights and dumbbells"></div><div class="tx"><h3>Weights Area</h3><p>Dumbbells, benches and strength machines for every level.</p></div></div>
+    <div class="card"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=900&q=80&auto=format&fit=crop" alt="Cardio training on a treadmill"></div><div class="tx"><h3>Cardio Zone</h3><p>Treadmills and cardio equipment to build stamina and burn calories.</p></div></div>
+    <div class="card"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=900&q=80&auto=format&fit=crop" alt="Group fitness class"></div><div class="tx"><h3>Group Classes</h3><p>Train together, stay motivated. Ask us for the latest class schedule.</p></div></div>
+    <div class="card"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=900&q=80&auto=format&fit=crop" alt="Personal training session"></div><div class="tx"><h3>Personal Training</h3><p>One-to-one coaching with a plan built around your goal.</p></div></div>
+    <div class="card"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=900&q=80&auto=format&fit=crop" alt="Woman training with dumbbells"></div><div class="tx"><h3>For Everyone</h3><p>New to the gym? Our team will help you get started with confidence.</p></div></div>
+    <div class="card"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=900&q=80&auto=format&fit=crop" alt="Kettlebell training"></div><div class="tx"><h3>Functional Training</h3><p>Kettlebells and functional workouts for strength and mobility.</p></div></div>
+  </div>
+</section>
+<div class="soft"><section id="plans">
+  <h2>Membership plans</h2>
+  <p class="sub">Pick the plan that fits your routine. Message us on WhatsApp for current membership prices and offers.</p>
+  <div class="plans">
+    <div class="plan"><div class="tag">Start</div><h3>Monthly</h3>
+      <ul><li>Full gym access</li><li>Weights &amp; cardio areas</li><li>Flexible, no long commitment</li></ul>
+      <a class="btn" href="https://wa.me/971521537623?text=Hello%20Sands%20Fitness%2C%20please%20share%20the%20monthly%20membership%20price." target="_blank" rel="noopener">Ask for Price</a></div>
+    <div class="plan hot"><div class="tag">Most Popular</div><h3>3 Months</h3>
+      <ul><li>Full gym access</li><li>Weights &amp; cardio areas</li><li>Better value than monthly</li></ul>
+      <a class="btn" href="https://wa.me/971521537623?text=Hello%20Sands%20Fitness%2C%20please%20share%20the%203-month%20membership%20price." target="_blank" rel="noopener">Ask for Price</a></div>
+    <div class="plan"><div class="tag">Best Value</div><h3>Annual</h3>
+      <ul><li>Full gym access all year</li><li>Weights &amp; cardio areas</li><li>Best value per month</li></ul>
+      <a class="btn" href="https://wa.me/971521537623?text=Hello%20Sands%20Fitness%2C%20please%20share%20the%20annual%20membership%20price." target="_blank" rel="noopener">Ask for Price</a></div>
+  </div>
+</section></div>
+<section>
+  <div class="split">
+    <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=1100&q=80&auto=format&fit=crop" alt="Trainer coaching a member"></div>
+    <div>
+      <h2>Coaches who push you further</h2>
+      <p class="sub">Whether your goal is weight loss, muscle, or simply feeling fit and healthy, our trainers will guide your workouts and keep you consistent.</p>
+      <a class="btn wa" href="https://wa.me/971521537623?text=Hello%20Sands%20Fitness%2C%20I%20would%20like%20to%20ask%20about%20personal%20training." target="_blank" rel="noopener">Ask About Personal Training</a>
+    </div>
+  </div>
+</section>
+<div class="soft"><section>
+  <h2>Visit us in Motor City</h2>
+  <p class="sub">Come by for a look around, or call us for timings and membership details.</p>
+  <div class="info">
+    <div class="box"><div class="k">Address</div><div class="v">G01 Daytona House, Motor City, Dubai</div></div>
+    <div class="box"><div class="k">Timings</div><div class="v">Open daily — call for timings</div></div>
+    <div class="box"><div class="k">Phone</div><div class="v"><a href="tel:+97144207997">+971 4 420 7997</a></div></div>
+    <div class="box"><div class="k">WhatsApp</div><div class="v"><a href="https://wa.me/971521537623" target="_blank" rel="noopener">+971 52 153 7623</a></div></div>
+    <div class="box"><div class="k">Email</div><div class="v"><a href="mailto:info@sandsfitness.ae">info@sandsfitness.ae</a></div></div>
+    <div class="box"><div class="k">Directions</div><div class="v"><a href="https://www.google.com/maps/search/?api=1&query=Sands+Fitness+Daytona+House+Motor+City+Dubai" target="_blank" rel="noopener">Open in Google Maps →</a></div></div>
+  </div>
+</section></div>
+<footer>
+  <div class="logo">SANDS <span>FITNESS</span></div>
+  <p>CMS Fitness Club LLC · G01 Daytona House, Motor City, Dubai</p>
+  <p>+971 4 420 7997 · info@sandsfitness.ae</p>
+  <p style="margin-top:16px;opacity:.75">Demo website by Mobeen Zahid</p>
+</footer>
+<div class="bar">
+  <a class="c" href="tel:+97144207997">Call</a>
+  <a class="w" href="https://wa.me/971521537623?text=Hello%20Sands%20Fitness%2C%20I%20would%20like%20to%20ask%20about%20membership." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</body>
+</html>
